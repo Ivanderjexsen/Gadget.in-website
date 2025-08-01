@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gadget.in - Toko Gadget Kekinian</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#">Beranda</a></li>
+        <li><a href="#">Produk</a></li>
+        <li><a href="#">Tentang Kami</a></li>
+        <li><a href="#">Kontak</a></li>
+      </ul>
+    </nav>
+    <div class="hero">
+      <h1>Gadget.in</h1>
+      <p>Pusat Gadget Terlengkap dan Terpercaya</p>
+      <button class="explore-btn">Jelajahi Sekarang</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="card-container">
+      <div class="card">
+        <img src="img/smartphone.jpg" alt="Smartphone" />
+        <h2>Smartphone</h2>
+        <p>Mulai dari Rp 1.499.000</p>
+        <button onclick="beli('Smartphone')">Beli Sekarang</button>
+      </div>
+
+      <div class="card">
+        <img src="img/smartwatch.jpg" alt="Smartwatch" />
+        <h2>Smartwatch</h2>
+        <p>Mulai dari Rp 799.000</p>
+        <button onclick="beli('Smartwatch')">Beli Sekarang</button>
+      </div>
+
+      <div class="card">
+        <img src="img/headphone.jpg" alt="Headphone" />
+        <h2>Aksesori</h2>
+        <p>Mulai dari Rp 399.000</p>
+        <button onclick="beli('Aksesori')">Beli Sekarang</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="navigation">
+      <button onclick="previous()">← Sebelumnya</button>
+      <button onclick="next()">Selanjutnya →</button>
+    </div>
+    <p>&copy; 2025 Gadget.in</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
